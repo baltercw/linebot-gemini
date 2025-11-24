@@ -1,4 +1,5 @@
 # test_gemini.py - 測試 Gemini API 連線
+# cspell:ignore dotenv
 from dotenv import load_dotenv
 import os
 import requests
